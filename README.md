@@ -4,10 +4,12 @@ Proyecto final del curso *Cómputo Distribuido y Paralelo* (ISIA-104, UPAO).
 
 ## Enlaces del proyecto
 
-- Diapositivas: *(pendiente)*
+- Diapositivas: (https://canva.link/s5hjcc4b7pm7hd5)
 - Google Colab: [colab.research.google.com/drive/1LhyZl4BsIJ9knz8R8d_naWp9SXUW-TSH](https://colab.research.google.com/drive/1LhyZl4BsIJ9knz8R8d_naWp9SXUW-TSH?usp=sharing)
 - Carpeta del dataset en Google Drive: [drive.google.com/drive/folders/1Vt41EqGCPb0X5aFw0wGufuIPmzhOvxMI](https://drive.google.com/drive/folders/1Vt41EqGCPb0X5aFw0wGufuIPmzhOvxMI)
-- Informe: (https://docs.google.com/document/d/1HwFKcJdKgbRhcYK2PH1XOWGl13CnwdHDT6kcAASQkzE/edit?tab=t.0)
+- Informe: (https://docs.google.com/document/d/1HwFKcJdKgbRhcYK2PH1XOWGl13CnwdHDT6kcAASQkzE/edit?tab=t.0)git pull origin main
+- Dataset original: [Carpeta en Google Drive](https://drive.google.com/drive/folders/1Vt41EqGCPb0X5aFw0wGufuIPmzhOvxMI)
+- Predicciones generadas: [`resultados/alertas.csv`](resultados/alertas.csv)
 
 ## Descripción
 
