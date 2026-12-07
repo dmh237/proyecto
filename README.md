@@ -10,6 +10,8 @@ Proyecto final del curso *Cómputo Distribuido y Paralelo* (ISIA-104, UPAO).
 - Informe: (https://docs.google.com/document/d/1HwFKcJdKgbRhcYK2PH1XOWGl13CnwdHDT6kcAASQkzE/edit?tab=t.0)
 - Dataset original: [Carpeta en Google Drive](https://drive.google.com/drive/folders/1Vt41EqGCPb0X5aFw0wGufuIPmzhOvxMI)
 - Predicciones generadas: [`resultados/alertas.csv`](resultados/alertas.csv)
+- Dashboard: (https://proyectofinalcomputo.netlify.app/)
+
 
 ## Descripción
 
