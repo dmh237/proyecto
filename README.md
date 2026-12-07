@@ -12,6 +12,8 @@ Proyecto final del curso *Cómputo Distribuido y Paralelo* (ISIA-104, UPAO).
 - Predicciones generadas: [`resultados/alertas.csv`](resultados/alertas.csv)
 - Dashboard: (https://proyectofinalcomputo.netlify.app/)
 
+> **Nota:** el archivo `resultados/alertas.csv` debe descargarse del repositorio y cargarse en el dashboard con el botón **Cargar mi CSV**. El archivo debe contener la columna `probabilidad_riesgo_alto`.
+
 
 ## Descripción
 
